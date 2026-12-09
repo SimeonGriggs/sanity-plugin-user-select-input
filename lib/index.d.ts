@@ -1,5 +1,1 @@
-import {Plugin as Plugin2} from 'sanity'
-
-export declare const userSelect: Plugin2<void>
-
-export {}
+export declare const userSelect: import("sanity").Plugin<void>;
