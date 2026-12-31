@@ -1,8 +1,8 @@
-> This is a **Sanity Studio v3** plugin.
+> This is a **Sanity Studio v6 and v7** plugin.
 
 # sanity-plugin-user-select-input
 
-*This is a Sanity Studio v3 plugin*
+*This is a Sanity Studio v6 and v7 plugin*
 
 Adds a searchable dropdown for all users on the project, and stores their User ID as a string field.
 

@@ -11,6 +11,7 @@
     "rootDir": ".",
     "outDir": "./lib",
     "jsx": "react-jsx",
-    "emitDeclarationOnly": true
+    "module": "preserve",
+    "noEmit": true
   }
 }
