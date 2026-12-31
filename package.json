@@ -56,7 +56,7 @@
     "@commitlint/config-conventional": "^19.2.2",
     "@sanity/pkg-utils": "^14.3.5",
     "@sanity/plugin-kit": "^12.0.0",
-    "@sanity/semantic-release-preset": "^4.1.8",
+    "@sanity/semantic-release-preset": "^6.0.0",
     "@types/react": "^19.3.3",
     "@typescript-eslint/eslint-plugin": "^5.56.0",
     "@typescript-eslint/parser": "^5.56.0",
@@ -76,7 +76,7 @@
     "react-is": "^18.2.0",
     "rimraf": "^4.4.0",
     "sanity": "^7.0.0",
-    "semantic-release": "^22.0.0",
+    "semantic-release": "^25.0.9",
     "styled-components": "^6.7.0",
     "typescript": "^6.0.3"
   },
